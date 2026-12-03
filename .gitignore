@@ -1,0 +1,57 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+# Environment variables (Critical)
+.env
+.env.*
+!.env.example
+
+# Python virtual environment
+.venv/
+venv/
+env/
+ENV/
+
+# Python cache & generated files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Scraped Data / Local Outputs
+data/
+*.json
+!config/*.json
+!data/
+!data/recent_news.json
+!data/yt_seen_ids.json
+!data/yt_progress.json
+!data/yt_schedule.json
+!data/gemini_youtube_usage.json
+!data/gemini_live_usage.json
+!data/gemini_digest_usage.json
+!data/news_archive.json
+!data/daily_digest_state.json
+!data/economic_calendar_state.json
+!data/event_tracking.json
+!data/feed_seen.json
+!data/monitoring_daily.json
+!data/classification_backlog.json
+!data/telegram_update_state.json
+!data/delivered_flashes.json
+!data/event_briefing_state.json
+*.csv
+*.sqlite3
+
+# Test & lint caches
+.tmp/
+runtime-data/
+output/
+.pytest_cache/
+.ruff_cache/
+
+# IDE & System files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Shared Codex lifecycle configuration
+!.codex/hooks.json
