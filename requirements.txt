@@ -1,5 +1,5 @@
 # free signals: https://194-242-56-10.sslip.io/m/gh
-aiohttp>=3.9
+aiohttp>=3.14.5
 websockets>=12.0
 python-dotenv>=1.0
 tzdata>=2025.2
